@@ -1,0 +1,22 @@
+{
+    "schemaVersion": 1,
+    "id": "shulkermod",
+    "version": "${version}",
+    "name": "Shulker Mod",
+    "description": "Right-click shulker boxes to open them anywhere - in hand or in any GUI",
+    "authors": ["Player"],
+    "contact": {},
+    "license": "MIT",
+    "environment": "*",
+    "entrypoints": {
+        "main": ["com.shulkermod.ShulkerMod"],
+        "client": ["com.shulkermod.ShulkerModClient"]
+    },
+    "mixins": ["shulkermod.mixins.json"],
+    "depends": {
+        "fabricloader": ">=0.16.0",
+        "minecraft": "~1.21.11",
+        "java": ">=21",
+        "fabric-api": "*"
+    }
+}
